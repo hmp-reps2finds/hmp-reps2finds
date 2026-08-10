@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HMP.REPS2FINDS</title>
+  <meta name="description" content="HMP.REPS2FINDS — catalogue de finds.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">HMP.<span>REPS2FINDS</span></a>
+  <button id="theme" class="icon-btn" aria-label="Changer le thème">☾</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">HMP FINDS</p>
+      <h1>Trouve ton prochain <span>find.</span></h1>
+      <p class="sub">Un catalogue rapide, filtrable et pensé pour mobile.</p>
+    </div>
+    <div class="stats">
+      <div><b id="count">0</b><small>produits</small></div>
+      <div><b id="clicks">0</b><small>clics</small></div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <input id="search" type="search" placeholder="Rechercher un produit…">
+    <div id="cats" class="categories"></div>
+  </section>
+
+  <section id="grid" class="grid"></section>
+  <p id="empty" class="empty" hidden>Aucun produit trouvé.</p>
+</main>
+
+<footer>HMP.REPS2FINDS · Catalogue indépendant</footer>
+<script src="app.js"></script>
+</body>
+</html>
